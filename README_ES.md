@@ -50,9 +50,9 @@ rust-gql-domain = { path = "../rust-gql-domain" }
 | Repo | Qué aporta |
 |------|------------|
 | **rust-gql-domain** (este) | newtypes + validación compartidos (native **y** wasm) |
-| [rust-gql-backend](https://github.com/rust-lasplamas/rust-gql-backend) | servidor async-graphql + axum; **emite** `schema.graphql` |
-| [rust-gql-frontend](https://github.com/rust-lasplamas/rust-gql-frontend) | cliente Leptos que reusa este crate en el navegador |
-| [rust-gql-docs](https://github.com/rust-lasplamas/rust-gql-docs) | mdBook bilingüe + rustdoc con el porqué |
+| [rust-gql-backend](https://github.com/rust-laspalmas/rust-gql-backend) | servidor async-graphql + axum; **emite** `schema.graphql` |
+| [rust-gql-frontend](https://github.com/rust-laspalmas/rust-gql-frontend) | cliente Leptos que reusa este crate en el navegador |
+| [rust-gql-docs](https://github.com/rust-laspalmas/rust-gql-docs) | mdBook bilingüe + rustdoc con el porqué |
 
 ---
 
@@ -61,7 +61,7 @@ rust-gql-domain = { path = "../rust-gql-domain" }
 <br>
 
 Parte de la exploración de aprendizaje **GraphQL de GofiGeeks → Rust** por
-[Rust Las Palmas](https://rust-lasplamas.dev) · [jesusperez.pro](https://jesusperez.pro).
+[Rust Las Palmas](https://rust-laspalmas.dev) · [jesusperez.pro](https://jesusperez.pro).
 No es un fork del taller — es un complemento.
 
 <br clear="left"/>
