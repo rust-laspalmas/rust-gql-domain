@@ -1,0 +1,26 @@
+[package]
+name = "rust-gql-domain"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[features]
+default = []
+# Enabled only by the backend (native). Adds async-graphql derives so the same
+# types serve as GraphQL objects without polluting the wasm frontend build.
+graphql = ["dep:async-graphql"]
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+garde = { version = "0.23.0", features = ["derive", "email", "url"] }
+chrono = { version = "0.4.45", default-features = false, features = [
+	"serde",
+	"std",
+] }
+async-graphql = { version = "7.2.1", optional = true, default-features = false }
+
+[dev-dependencies]
+serde_json = "1.0.150"
